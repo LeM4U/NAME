@@ -1,0 +1,426 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    
+<head> 
+    <meta charset="UTF-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <title>Windows 98 Desktop</title> 
+    <link rel="stylesheet" href="styles.css"> 
+</head> 
+<body> 
+    <div id="loading-screen" class="loading-screen"> 
+        <div class="loading-window"> 
+            <img src="/Milbit page/milbitlogo.png" alt="Logo de Windows" class="windows-logo"> 
+            <h1>Cargando</h1> 
+            <div class="loading-dots"> 
+                <span class="dot">.</span> 
+                <span class="dot">.</span> 
+                <span class="dot">.</span> 
+            </div> 
+            <div class="progress-bar-container"> 
+                <div class="progress-bar" id="progress-bar"></div> 
+            </div> 
+        </div> 
+    </div>
+    <!-- Botones -->
+    <button class="launcher" data-open="window1">
+        <img src="https://images.squarespace-cdn.com/content/541e062be4b07b5243b4316d/04d6fe8e-3301-4011-81f8-dc19c4f1f6a2/document+icon+windows98.png?content-type=image%2Fpng" alt="Doc 1" width="50">
+        <span>INICIO</span>
+    </button>
+
+    <button class="launcher" data-open="window2">
+        <img src="https://images.squarespace-cdn.com/content/541e062be4b07b5243b4316d/04d6fe8e-3301-4011-81f8-dc19c4f1f6a2/document+icon+windows98.png?content-type=image%2Fpng" alt="Doc 2" width="50">
+        <span>JUEGOS</span>
+    </button>
+
+    <button class="launcher" data-open="window3">
+        <img src="https://images.squarespace-cdn.com/content/541e062be4b07b5243b4316d/04d6fe8e-3301-4011-81f8-dc19c4f1f6a2/document+icon+windows98.png?content-type=image%2Fpng" alt="Doc 3" width="50">
+        <span>NOTICIAS</span>
+    </button>
+
+    <button class="launcher" data-open="window4">
+        <img src="https://images.squarespace-cdn.com/content/541e062be4b07b5243b4316d/04d6fe8e-3301-4011-81f8-dc19c4f1f6a2/document+icon+windows98.png?content-type=image%2Fpng" alt="Doc 4" width="50">
+        <span>TRABAJOS</span>
+    </button>
+
+    <button class="launcher" data-open="window5">
+        <img src="https://images.squarespace-cdn.com/content/541e062be4b07b5243b4316d/04d6fe8e-3301-4011-81f8-dc19c4f1f6a2/document+icon+windows98.png?content-type=image%2Fpng" alt="Doc 5" width="50">
+        <span>PAINT</span>
+    </button>
+
+    <button class="launcher" data-open="window6">
+        <img src="https://images.squarespace-cdn.com/content/541e062be4b07b5243b4316d/04d6fe8e-3301-4011-81f8-dc19c4f1f6a2/document+icon+windows98.png?content-type=image%2Fpng" alt="Doc 6" width="50">
+        <span>REDES SOCIALES</span>
+    </button>
+
+    <!-- Ventana 1 -->
+    <div id="window1" class="window">
+        <div class="navbar">
+            <button class="close-btn">x</button>
+        </div>
+        <div class="c1">
+            <div class="t1-1">
+                <h1>Bienvenidos a Milbit Estudios</h1>
+                <p>En Milbit Studios, somos un estudio emergente dedicado al desarrollo de videojuegos, con grandes expectativas y un compromiso firme hacia el futuro de la industria del entretenimiento digital.</p>
+            </div>
+            <div class="img1-1">
+                <img class="content_img-first" src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=687,fit=crop/YleqNP1zX5f36gK/milbit-png-2-solo-logo-AE0aX3nrD5iNGzkG.png" alt="Logo de Milbit Estudios">
+            </div>
+            <div class="t1-2">
+                <h2>Desarrollo de Juegos</h2>
+                <p>Creamos experiencias únicas en videojuegos, con un enfoque innovador y un gran futuro por delante.</p>
+            </div>
+            <div class="t1-3">
+                <h2>Experiencia Rápida</h2>
+                <p>Aprovechamos nuestra energía y pasión para ofrecer productos de calidad en la industria de videojuegos.</p>
+            </div>
+            <div class="img1-2">
+                <img class="content_img-second" src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=738,fit=crop/YleqNP1zX5f36gKk/imagen_2025-02-01_012557885-mxBMOg6g0pC5vQBp.png" alt="Imagen de experiencia">
+            </div>
+                        <div class="t1-4">
+                <h2>Innovación Creativa</h2>
+                <p>Desarrollamos conceptos originales que transforman ideas en videojuegos emocionantes y atractivos para todos.</p>
+            </div>
+            <div class="img1-3">
+                <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=748,fit=crop/YleqNP1zX5f36gKk/sin_titulo-3-AR0M83Q0JoIJBB7Q.png" alt="Imagen de innovación">
+            </div>
+        </div>
+    </div>
+
+    <!-- Ventana 2 -->
+    <div id="window2" class="window">
+        <div class="navbar">
+            <button class="close-btn">x</button>
+        </div>
+        <div class="c2">
+            <div class="t2-2">
+                <h2>Nuestros Juegos</h2>
+            </div>
+            <div class="t2-1">
+                <h1>BoundLand 1.0.0</h1>
+                <p>Boundland Demo es un videojuego 2D en desarrollo por Milbit Estudios, inspirado en Hollow Knight y Little Nightmares. Con una atmósfera oscura y minimalista, se enfoca en la simplicidad de su diseño y mecánicas para ofrecer una experiencia inmersiva. En su fase inicial, contará con un único nivel, y según la respuesta del público, se decidirá si se crea una secuela o se amplía el contenido.¡En el botón de abajo puedes descargar Boundland?</p>
+            </div>
+            <div class="img2-1">
+                <img class="content_img-first" src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=590,fit=crop/YleqNP1zX5f36gKk/imagen_2025-02-01_012557885-mxBMOg6g0pC5vQBp.png" alt="Logo de Milbit Estudios">
+            </div>
+            <div class="d2-1">
+                <a href="https://drive.google.com/file/d/1d4Pnsx17EcPWnBEZ11k-JrXOGNTK3eSI/view">Descargar</a>
+            </div> 
+            <div class="t2-3">
+                <h2>ZIOKUN</h2>
+                <p>ZIOKUN es una pequeña demo de un proyecto 2D con potencial para desarrollarse en el futuro. Aunque no continuará como juego completo, esta versión se queda disponible como una demo jugable gratuita. En ella puedes explorar cuevas, luchar contra criaturas y disfrutar de su música, además de probar una máquina arcade colocada en el juego.¡Esperamos que lo disfrutes y le des una oportunidad!</p>
+            </div>
+            <div class="img2-2">
+                <img class="content_img-second" src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=707,fit=crop/YleqNP1zX5f36gKk/image-YleW7DZvz4ukzMNb.png" alt="Imagen de experiencia">
+            </div>
+            <div class="d2-2">
+                <a href="https://drive.google.com/file/d/1qWQZ419XCzDHQ5PwgIcaIcQNRn8JJZFt/view">Descargar</a>
+            </div> 
+            <div class="t2-4">
+                <h2>Pure Blooded</h2>
+                <p>Proximamente</p>
+            </div>
+            <div class="img2-3">
+                <img src="https://static.vecteezy.com/system/resources/previews/060/280/583/non_2x/question-mark-question-mark-icon-pixel-art-style-png.png">
+            </div>
+            <div class="d2-3">
+                <a href="">Descargar</a>
+            </div> 
+        </div>
+    </div>
+
+    <!-- Ventana 3 -->
+    <div id="window3" class="window">
+        <div class="navbar">
+            <button class="close-btn">x</button>
+        </div>
+        <div class="c3">
+            <div class="t3-2">
+                <h2>Milbit Noticias</h2>
+                <p>Lo nuevo en Milbit</p>
+            </div>
+
+            <div class="t3-1">
+                <h1>Discord de la comunidad Milbit Estudios</h1>
+                <p>¡Estamos emocionados de anunciar nuestro nuevo servidor de Discord! Únete para seguir el proyecto de cerca, conectar con la comunidad y ser parte de la experiencia en primera persona. ¡Te esperamos!</p>
+                <span>2/10/2025</span>
+            </div>
+            <div class="img3-1">
+                <img class="content_img-first" src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=3600,h=2160,fit=crop/YleqNP1zX5f36gKk/discord_logo_icon_193568-AzGX3N3Vz4hO8xb3.webp" alt="Logo de Milbit Estudios">
+            </div>
+
+            <div class="t3-3">
+                <h2>Milbit Estudios participará en la competición de las JAM.</h2>
+                <p>Milbit Estudio, un estudio de videojuegos independiente, ha confirmado su participación en la próxima edición de las Game JAM, una competencia que reúne a creadores de todo el mundo para desarrollar videojuegos en un corto período de tiempo. Esta competición, que tiene como objetivo fomentar la creatividad y la innovación, culminará con la elección de un ganador entre los proyectos presentados. El videojuego que Milbit Estudio está desarrollando para la JAM promete sorprender a los participantes y al público, con una jugabilidad única que se revelará progresivamente a medida que avance la competencia. A lo largo de las próximas semanas, el equipo irá mostrando el progreso de su proyecto, compartiendo avances y detalles clave de su desarrollo. El estudio espera que su participación en las Game JAM sea una excelente oportunidad para demostrar su talento y competir con otros estudios emergentes.</p>
+                <span>1/2/2025</span>
+            </div>
+            <div class="img3-2">
+                <img class="content_img-second" src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1624,h=688,fit=crop/YleqNP1zX5f36gKk/imagen_2025-01-03_224747217-A3QOoKDMEnsXNzJD.png" alt="Imagen de experiencia">
+            </div>
+
+            <div class="t3-4">
+                <h2>Feliz Noche Buena</h2>
+                <p>Desde Milbit Estudios, les deseamos una feliz nochebuena, y un feliz 2025. ¡Este año será nuestro!</p>
+                <span>12/23/2024</span>
+            </div>
+            <div class="img3-3">
+                <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=3600,h=2160,fit=crop/YleqNP1zX5f36gKk/milbit-png-AzG31aLEXVFqwZ9W.png">
+            </div>
+        </div>
+    </div>
+
+    <!--Ventana 4-->
+    <div id="window4" class="window">
+        <div class="navbar">
+            <button class="close-btn">x</button>
+        </div>
+        <div class="c4">
+            <div class="t4-1">
+                <h1>¡Buscamos gente!</h1>
+                <p>Uníos a Milbit para forjar vuestro camino y crear inolvidables experiencias para los jugadores.</p>
+            </div>
+
+            <div class="t4-2">
+                <h2>30+</h2>
+                <p>Puestos disponibles</p>
+            </div>
+            <div class="t4-3">
+                <h2>20+</h2>
+                <p>Integrantes</p>
+            </div>
+            <div class="t4-4">
+                <a href="https://www.riotgames.com/es">Descubrir oportunidades</a>
+            </div>
+            <div class="img4-1">
+                <span>Imagen</span>
+            </div>
+        </div>
+    </div>
+
+    <!--Ventana 5-->
+    <div id="window5" class="window">
+        <div class="navbar">
+            <button class="close-btn">x</button>
+        </div>
+        <div id="paint-container">
+            <div id="paint-toolbar">
+                <button id="drawBtn" class="paint-btn active" type="button">Dibujar</button>
+                <button id="eraseBtn" class="paint-btn" type="button">Borrar</button>
+                <input type="color" id="colorPicker" value="#000000" title="Color de pincel" />
+                <select id="brushSize" title="Tamaño del pincel">
+                    <option value="1">1 px</option>
+                    <option value="3" selected>3 px</option>
+                    <option value="5">5 px</option>
+                    <option value="10">10 px</option>
+                    <option value="15">15 px</option>
+                </select>
+                <button id="clearBtn" class="paint-btn" type="button">Limpiar</button>
+                <div id="eraser-cursor"></div>
+            </div>
+            <canvas id="paintCanvas" width="460" height="280"></canvas>
+        </div>
+    </div>
+
+        <!--Ventana 6-->
+    <div id="window6" class="window">
+        <div class="navbar">
+            <button class="close-btn">x</button>
+        </div>
+        <div class="c6">
+            <div class="t6-1">
+                <a href=""> UNETE A NUESTRO DISCORD</a>
+            </div>
+            <div class="img6-1"></div>
+            <div class="t6-2">
+                <a href=""> UNETE A NUESTRO CUENTA DE INSTAGRAM</a>
+            </div>
+            <div class="img6-2"></div>
+            <div class="t6-3">
+                <a href=""> UNETE A NUESTRO CUENTA DE X</a>
+            </div>
+            <div class="img6-3"></div>
+        </div>
+    </div>
+
+    <script>
+        // Abrir ventana
+        document.querySelectorAll('.launcher').forEach(button => {
+            button.addEventListener('click', () => {
+                const target = document.getElementById(button.dataset.open);
+                target.style.display = 'block';
+                // Posición inicial aleatoria para evitar superposición
+                const x = Math.random() * (window.innerWidth - 350);
+                const y = Math.random() * (window.innerHeight - 250);
+                target.style.left = `${x}px`;
+                target.style.top = `${y}px`;
+            });
+        });
+
+        // Cerrar ventana
+        document.querySelectorAll('.close-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const window = button.closest('.window');
+                window.style.display = 'none';
+            });
+        });
+
+        // Hacer ventanas arrastrables
+        document.querySelectorAll('.navbar').forEach(navbar => {
+            let offsetX, offsetY;
+            const window = navbar.parentElement;
+
+            navbar.addEventListener('mousedown', e => {
+                e.preventDefault();
+                offsetX = e.clientX - window.getBoundingClientRect().left;
+                offsetY = e.clientY - window.getBoundingClientRect().top;
+
+                document.body.style.cursor = 'grabbing';
+                document.addEventListener('mousemove', moveWindow);
+                document.addEventListener('mouseup', stopDrag);
+            });
+
+            function moveWindow(e) {
+                const x = e.clientX - offsetX;
+                const y = e.clientY - offsetY;
+                window.style.left = `${x}px`;
+                window.style.top = `${y}px`;
+            }
+
+            function stopDrag() {
+                document.removeEventListener('mousemove', moveWindow);
+                document.body.style.cursor = 'default';
+            }
+        });
+
+        // Barra de progreso
+        let progress = 0;
+        const progressBar = document.getElementById('progress-bar');
+
+        const interval = setInterval(() => {
+            if (progress >= 100) {
+                clearInterval(interval);
+                // Ocultar la pantalla de carga después de completar el progreso
+                const loadingScreen = document.getElementById('loading-screen');
+                loadingScreen.style.display = 'none';
+            } else {
+                progress += 10; // Incrementar el progreso
+                progressBar.style.width = `${progress}%`; // Actualizar el ancho de la barra
+            }
+        }, 500); // Actualizar cada 500 ms
+    </script>
+    <script>
+            // Paint funcional solo en ventana 5
+    (function() {
+    document.addEventListener('DOMContentLoaded', () => {
+        const window5 = document.getElementById('window5');
+        if (!window5) return;
+
+        const canvas = window5.querySelector('#paintCanvas');
+        const ctx = canvas.getContext('2d');
+        const colorPicker = window5.querySelector('#colorPicker');
+        const brushSizeSelect = window5.querySelector('#brushSize');
+        const drawBtn = window5.querySelector('#drawBtn');
+        const eraseBtn = window5.querySelector('#eraseBtn');
+        const clearBtn = window5.querySelector('#clearBtn');
+
+        if (!canvas || !ctx || !colorPicker || !brushSizeSelect || !drawBtn || !eraseBtn || !clearBtn) {
+        console.error('Faltan elementos para Paint en ventana 5');
+        return;
+        }
+
+        let isDrawing = false;
+        let currentTool = 'draw';
+        let lastX = 0;
+        let lastY = 0;
+
+        function setTool(tool) {
+        currentTool = tool;
+        if (tool === 'draw') {
+            drawBtn.classList.add('active');
+            eraseBtn.classList.remove('active');
+        } else {
+            eraseBtn.classList.add('active');
+            drawBtn.classList.remove('active');
+        }
+        }
+
+        drawBtn.addEventListener('click', () => setTool('draw'));
+        eraseBtn.addEventListener('click', () => setTool('erase'));
+        clearBtn.addEventListener('click', () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        });
+
+        function startDrawing(x, y) {
+        isDrawing = true;
+        lastX = x;
+        lastY = y;
+        }
+
+        function drawLine(x, y) {
+        if (!isDrawing) return;
+
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+
+        if (currentTool === 'draw') {
+            ctx.strokeStyle = colorPicker.value;
+            ctx.lineWidth = parseInt(brushSizeSelect.value, 10);
+        } else {
+            ctx.strokeStyle = '#FFFFFF'; // blanco para borrar
+            ctx.lineWidth = 20; // tamaño fijo para borrador
+        }
+
+        ctx.beginPath();
+        ctx.moveTo(lastX, lastY);
+        ctx.lineTo(x, y);
+        ctx.stroke();
+
+        lastX = x;
+        lastY = y;
+        }
+
+        function stopDrawing() {
+        isDrawing = false;
+        }
+
+        // Eventos mouse
+        canvas.addEventListener('mousedown', e => {
+        const rect = canvas.getBoundingClientRect();
+        startDrawing(e.clientX - rect.left, e.clientY - rect.top);
+        });
+
+        canvas.addEventListener('mousemove', e => {
+        const rect = canvas.getBoundingClientRect();
+        drawLine(e.clientX - rect.left, e.clientY - rect.top);
+        });
+
+        canvas.addEventListener('mouseup', stopDrawing);
+        canvas.addEventListener('mouseleave', stopDrawing);
+
+        // Eventos touch
+        canvas.addEventListener('touchstart', e => {
+        e.preventDefault();
+        const rect = canvas.getBoundingClientRect();
+        const touch = e.touches[0];
+        startDrawing(touch.clientX - rect.left, touch.clientY - rect.top);
+        }, { passive: false });
+
+        canvas.addEventListener('touchmove', e => {
+        e.preventDefault();
+        const rect = canvas.getBoundingClientRect();
+        const touch = e.touches[0];
+        drawLine(touch.clientX - rect.left, touch.clientY - rect.top);
+        }, { passive: false });
+
+        canvas.addEventListener('touchend', e => {
+        e.preventDefault();
+        stopDrawing();
+        }, { passive: false });
+
+        // Inicializar herramienta dibujar
+        setTool('draw');
+    });
+    })();
+    </script>
+</body> 
+</html>
